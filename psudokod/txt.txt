@@ -1,0 +1,12 @@
+SLUMPA ett tal mellan 1 och 10
+SÄTT 'running' till sant
+
+SÅ LÄNGE 'running' är sant:
+    LÄS IN gissning från användaren
+    OM gissning är mindre än slumptal:
+        SKRIV "Gissa högre"
+    ANNARS OM gissning är större än slumptal:
+        SKRIV "Gissa lägre"
+    Vid korrekt svar:
+        SKRIV "Rätt svarat!"
+        SÄTT 'running' till falskt

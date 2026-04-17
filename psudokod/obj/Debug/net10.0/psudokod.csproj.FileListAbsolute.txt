@@ -1,0 +1,14 @@
+C:\Users\emil.altberg\Desktop\Programering 1\psudokod\psudokod\bin\Debug\net10.0\psudokod.exe
+C:\Users\emil.altberg\Desktop\Programering 1\psudokod\psudokod\bin\Debug\net10.0\psudokod.deps.json
+C:\Users\emil.altberg\Desktop\Programering 1\psudokod\psudokod\bin\Debug\net10.0\psudokod.runtimeconfig.json
+C:\Users\emil.altberg\Desktop\Programering 1\psudokod\psudokod\bin\Debug\net10.0\psudokod.dll
+C:\Users\emil.altberg\Desktop\Programering 1\psudokod\psudokod\bin\Debug\net10.0\psudokod.pdb
+C:\Users\emil.altberg\Desktop\Programering 1\psudokod\psudokod\obj\Debug\net10.0\psudokod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emil.altberg\Desktop\Programering 1\psudokod\psudokod\obj\Debug\net10.0\psudokod.AssemblyInfoInputs.cache
+C:\Users\emil.altberg\Desktop\Programering 1\psudokod\psudokod\obj\Debug\net10.0\psudokod.AssemblyInfo.cs
+C:\Users\emil.altberg\Desktop\Programering 1\psudokod\psudokod\obj\Debug\net10.0\psudokod.csproj.CoreCompileInputs.cache
+C:\Users\emil.altberg\Desktop\Programering 1\psudokod\psudokod\obj\Debug\net10.0\psudokod.dll
+C:\Users\emil.altberg\Desktop\Programering 1\psudokod\psudokod\obj\Debug\net10.0\refint\psudokod.dll
+C:\Users\emil.altberg\Desktop\Programering 1\psudokod\psudokod\obj\Debug\net10.0\psudokod.pdb
+C:\Users\emil.altberg\Desktop\Programering 1\psudokod\psudokod\obj\Debug\net10.0\psudokod.genruntimeconfig.cache
+C:\Users\emil.altberg\Desktop\Programering 1\psudokod\psudokod\obj\Debug\net10.0\ref\psudokod.dll
